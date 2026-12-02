@@ -3,25 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <title>DataVis - Assignment 2</title>
-    
-    Instead of this blank page, your beautiful visualizations should appear here :)
-    
-    <!-- Loading d3js version 5-->
-    <script src="d3.v5.min.js"></script>
-  
-    
-    <!-- Loading style.css; use if needed -->
-    <link rel="stylesheet" href="style.css">
 
+    <!-- Loading d3js version 5 -->
+    <script src="d3.v5.min.js"></script>
+
+    <!-- Loading style.css -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+    <div class="container">
+        <!-- Main Scatterplot Area -->
+        <div class="chart-panel">
+            <h2>Car Dataset: Horsepower vs. City MPG</h2>
+            <div id="scatterplot"></div>
+        </div>
 
-<!-- YOUR SOLUTION GOES HERE-->
+        <!-- Selection Details & Bonus Starplot Area -->
+        <div class="details-panel">
+            <h3 id="car-name">Click a dot to inspect a car</h3>
+            <table id="attr-table"></table>
+            <div id="starplot"></div>
+        </div>
+    </div>
 
-
-<!-- loading the main javascript file; implement logic there -->
-<script src="main.js"></script>
-
+    <!-- Loading the main javascript file -->
+    <script src="main.js"></script>
 </body>
 </html>
